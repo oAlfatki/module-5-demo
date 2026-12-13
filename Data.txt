@@ -1,2 +1,3 @@
 name: osamah alfatki
-school: taiz univercity
+school: taiz school
+country: yemen
