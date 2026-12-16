@@ -1,4 +1,0 @@
-name: osamah alfatki
-Nighbourhood:Slman 
-school: taiz school
-country: yemen
